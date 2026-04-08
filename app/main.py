@@ -30,7 +30,7 @@ def create_app() -> FastAPI:
 
     # As rotas de tarefas ficam em um modulo separado para
     # evitar concentrar toda a aplicacao em um unico arquivo.
-    app.include_router(todo_router)
+    app.include_router(todo_router, prefix="/api/v1")
 
     @app.get("/", response_model=ApiResponse[dict[str, str]])
     async def read_root() -> ApiResponse[dict[str, str]]:
