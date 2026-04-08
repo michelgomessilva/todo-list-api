@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+GUIA_IMPLEMENTACAO.md
+PLANO_DE_AULA_MENTORIA.md
+SCRIPT_APRESENTACAO_MENTORIA.md

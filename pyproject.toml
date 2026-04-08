@@ -1,0 +1,11 @@
+[project]
+name = "todolistapi"
+version = "0.1.0"
+description = "Educational Todo List API built with FastAPI for mentoring sessions."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.116.0",
+    "pydantic>=2.11.0",
+    "uvicorn>=0.35.0",
+]
