@@ -4,8 +4,14 @@ from fastapi import FastAPI
 
 from app.core.handlers import register_exception_handlers
 from app.core.middleware import RequestTimingMiddleware
+from app.database import Base, engine
 from app.models.common import ApiResponse
 from app.routes.todo_routes import router as todo_router
+
+# Cria as tabelas no banco se ainda nao existirem.
+# Em producao usa-se Alembic para migrations, mas aqui
+# create_all e suficiente para manter o foco no aprendizado.
+Base.metadata.create_all(bind=engine)
 
 
 def create_app() -> FastAPI:
